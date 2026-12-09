@@ -25,7 +25,7 @@ setup(
     packages=list(find_packages('.')),
     version="0.2",
     author="Upasana Dutta; Bailey K. Fosdick; Aaron Clauset",
-    author_email="upasana.dutta@colorado.edu",
+    author_email="upasanad@seas.upenn.edu",
     description="A tool for sampling networks from the Configuration model",
     long_description=long_description,
     long_description_content_type="text/markdown",
